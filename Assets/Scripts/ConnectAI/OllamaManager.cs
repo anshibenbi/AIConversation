@@ -23,21 +23,6 @@ public class OllamaMessage
     }
 }
 
-[Serializable]
-public class OllamaChatRequest
-{
-    public string model;
-    public List<OllamaMessage> messages;
-    public bool stream;
-
-    public OllamaChatRequest(string model, List<OllamaMessage> messages, bool stream)
-    {
-        this.model = model;
-        this.messages = messages;
-        this.stream = stream;
-    }
-}
-
 // 非流式响应：Ollama 一次返回完整 JSON
 [Serializable]
 public class OllamaChatResponse
